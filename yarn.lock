@@ -117,7 +117,7 @@ __metadata:
     "@remix-project/remixd": "npm:^0.6.46"
     "@safe-global/api-kit": "npm:^1.3.1"
     "@safe-global/protocol-kit": "npm:1.3.0"
-    "@safe-global/safe-core-sdk-types": "npm:2.3.0"
+    "@safe-global/safe-core-sdk-types": "npm:5.1.0"
     "@typechain/ethers-v5": "npm:^11.1.2"
     "@typechain/hardhat": "npm:7.0.0"
     "@types/jest": "npm:^29.5.13"
@@ -6522,7 +6522,16 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@safe-global/safe-core-sdk-types@npm:2.3.0, @safe-global/safe-core-sdk-types@npm:^2.3.0":
+"@safe-global/safe-core-sdk-types@npm:5.1.0":
+  version: 5.1.0
+  resolution: "@safe-global/safe-core-sdk-types@npm:5.1.0"
+  dependencies:
+    abitype: "npm:^1.0.2"
+  checksum: 10c0/f8572603f5980f2653be51cb148e4a014c06fd063e5bac1e318f1bed7f3485f6380e6ee0e4a2d4998dd5707ae537aaf781e7a1d25839c1ec3173676626fdf6ff
+  languageName: node
+  linkType: hard
+
+"@safe-global/safe-core-sdk-types@npm:^2.3.0":
   version: 2.3.0
   resolution: "@safe-global/safe-core-sdk-types@npm:2.3.0"
   dependencies:
@@ -9002,6 +9011,21 @@ __metadata:
     zod:
       optional: true
   checksum: 10c0/d685351a725c49f81bdc588e2f3825c28ad96c59048d4f36bf5e4ef30935c31f7e60b5553c70177b77a9e4d8b04290eea43d3d9c1c2562cb130381c88b15d39f
+  languageName: node
+  linkType: hard
+
+"abitype@npm:^1.0.2":
+  version: 1.1.1
+  resolution: "abitype@npm:1.1.1"
+  peerDependencies:
+    typescript: ">=5.0.4"
+    zod: ^3.22.0 || ^4.0.0
+  peerDependenciesMeta:
+    typescript:
+      optional: true
+    zod:
+      optional: true
+  checksum: 10c0/d52fd8195cb37cdb462ba4d1817dafdba8da403eeab50f144f251748d7458a43308ee29ea46889db2969c91c074780e6d1f00f86acd22dc5772570432ee56b9c
   languageName: node
   linkType: hard
 
